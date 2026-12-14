@@ -71,7 +71,7 @@
 
 ### 部署
 - **平台**: [Vercel](https://vercel.com/)
-- **CI/CD**: GitHub Actions (自動部署)
+- **自動部署**: Vercel Git Integration（push 後自動部署）
 
 ---
 
